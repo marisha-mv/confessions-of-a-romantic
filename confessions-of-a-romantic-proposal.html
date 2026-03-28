@@ -1,0 +1,1116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confessions of a Romantic | Instagram Content Strategy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f0f23 100%);
+            color: #e8e8e8;
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 60px 40px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+            padding-bottom: 40px;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            font-weight: 300;
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+            background: linear-gradient(90deg, #f8b500, #e8d5b7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            color: #888;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .meta {
+            margin-top: 30px;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        .meta span {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        h2 {
+            font-size: 1.6rem;
+            font-weight: 400;
+            margin: 50px 0 25px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f8b500;
+            display: inline-block;
+        }
+
+        h3 {
+            font-size: 1.2rem;
+            font-weight: 500;
+            margin: 30px 0 15px;
+            color: #f8b500;
+        }
+
+        p {
+            margin-bottom: 15px;
+            color: #ccc;
+        }
+
+        .highlight-box {
+            background: rgba(248, 181, 0, 0.1);
+            border-left: 3px solid #f8b500;
+            padding: 25px 30px;
+            margin: 25px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .highlight-box p {
+            margin: 0;
+            font-style: italic;
+            font-size: 1.1rem;
+            color: #e8d5b7;
+        }
+
+        .section {
+            margin-bottom: 50px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: rgba(255,255,255,0.03);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        th, td {
+            padding: 15px 20px;
+            text-align: left;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+
+        th {
+            background: rgba(248, 181, 0, 0.15);
+            color: #f8b500;
+            font-weight: 500;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+        }
+
+        td {
+            color: #bbb;
+        }
+
+        tr:hover {
+            background: rgba(255,255,255,0.02);
+        }
+
+        .confession-card {
+            background: rgba(255,255,255,0.03);
+            border-radius: 12px;
+            padding: 30px;
+            margin: 25px 0;
+            border: 1px solid rgba(255,255,255,0.05);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .confession-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+        }
+
+        .confession-number {
+            font-size: 0.8rem;
+            color: #f8b500;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+        }
+
+        .confession-text {
+            font-size: 1.3rem;
+            font-weight: 300;
+            line-height: 1.9;
+            color: #fff;
+            margin-bottom: 20px;
+            font-style: italic;
+        }
+
+        .visual-direction {
+            background: rgba(0,0,0,0.3);
+            padding: 15px 20px;
+            border-radius: 6px;
+            margin-top: 15px;
+        }
+
+        .visual-direction strong {
+            color: #f8b500;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .visual-direction p {
+            margin: 8px 0 0;
+            font-size: 0.95rem;
+            color: #999;
+        }
+
+        .prompt-box {
+            background: #0d0d1a;
+            padding: 20px;
+            border-radius: 6px;
+            margin-top: 15px;
+            font-family: 'Monaco', 'Consolas', monospace;
+            font-size: 0.85rem;
+            color: #7fdbca;
+            border: 1px solid rgba(127, 219, 202, 0.2);
+        }
+
+        .prompt-box strong {
+            color: #f8b500;
+            display: block;
+            margin-bottom: 10px;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        .tools-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 25px 0;
+        }
+
+        .tool-card {
+            background: rgba(255,255,255,0.03);
+            padding: 25px;
+            border-radius: 10px;
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .tool-card h4 {
+            color: #f8b500;
+            margin-bottom: 10px;
+            font-weight: 500;
+        }
+
+        .tool-card .price {
+            font-size: 0.85rem;
+            color: #666;
+            margin-bottom: 10px;
+        }
+
+        .tool-card p {
+            font-size: 0.95rem;
+            margin: 0;
+        }
+
+        .bio-option {
+            background: rgba(255,255,255,0.03);
+            padding: 25px;
+            border-radius: 10px;
+            margin: 15px 0;
+            font-family: 'Monaco', 'Consolas', monospace;
+            font-size: 0.95rem;
+            line-height: 1.8;
+            color: #ccc;
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .bio-option strong {
+            color: #f8b500;
+            font-family: 'Segoe UI', sans-serif;
+            display: block;
+            margin-bottom: 15px;
+        }
+
+        .workflow-step {
+            display: flex;
+            gap: 20px;
+            margin: 20px 0;
+            padding: 20px;
+            background: rgba(255,255,255,0.02);
+            border-radius: 8px;
+        }
+
+        .step-number {
+            width: 40px;
+            height: 40px;
+            background: #f8b500;
+            color: #1a1a2e;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            flex-shrink: 0;
+        }
+
+        .step-content h4 {
+            color: #fff;
+            margin-bottom: 8px;
+        }
+
+        .step-content p {
+            margin: 0;
+            font-size: 0.95rem;
+        }
+
+        .funnel-diagram {
+            background: rgba(255,255,255,0.03);
+            padding: 30px;
+            border-radius: 12px;
+            margin: 25px 0;
+        }
+
+        .funnel-layer {
+            padding: 20px;
+            margin: 10px 0;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .funnel-layer.primary {
+            background: rgba(248, 181, 0, 0.2);
+            border: 1px solid rgba(248, 181, 0, 0.3);
+        }
+
+        .funnel-layer.secondary {
+            background: rgba(248, 181, 0, 0.1);
+            border: 1px solid rgba(248, 181, 0, 0.2);
+            margin-left: 30px;
+            margin-right: 30px;
+        }
+
+        .funnel-layer.tertiary {
+            background: rgba(248, 181, 0, 0.05);
+            border: 1px solid rgba(248, 181, 0, 0.1);
+            margin-left: 60px;
+            margin-right: 60px;
+        }
+
+        .funnel-arrow {
+            text-align: center;
+            color: #f8b500;
+            font-size: 1.5rem;
+            margin: 5px 0;
+        }
+
+        .checklist {
+            list-style: none;
+            margin: 20px 0;
+        }
+
+        .checklist li {
+            padding: 12px 0;
+            padding-left: 35px;
+            position: relative;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+            color: #bbb;
+        }
+
+        .checklist li:before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 14px;
+            width: 18px;
+            height: 18px;
+            border: 2px solid #f8b500;
+            border-radius: 4px;
+        }
+
+        .cta-section {
+            background: linear-gradient(135deg, rgba(248, 181, 0, 0.15) 0%, rgba(248, 181, 0, 0.05) 100%);
+            padding: 40px;
+            border-radius: 12px;
+            text-align: center;
+            margin-top: 50px;
+            border: 1px solid rgba(248, 181, 0, 0.2);
+        }
+
+        .cta-section h3 {
+            color: #fff;
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+
+        .cta-section p {
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 60px;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: #555;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 40px 25px;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            .meta {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .confession-text {
+                font-size: 1.1rem;
+            }
+        }
+
+        @media print {
+            body {
+                background: white;
+                color: #333;
+            }
+
+            .confession-card, .tool-card, .bio-option, .workflow-step {
+                break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Confessions of a Romantic</h1>
+            <p class="subtitle">Instagram Content Strategy & Production Brief</p>
+            <div class="meta">
+                <span>Account: @akshayhlofficial</span>
+                <span>Prepared: March 2026</span>
+            </div>
+        </header>
+
+        <!-- EXECUTIVE SUMMARY -->
+        <section class="section">
+            <h2>Executive Summary</h2>
+            <p>This document outlines the complete content strategy to grow @akshayhlofficial from the ground up using a differentiated content approach: <strong>"Confessions of a Romantic"</strong> - poetic, vulnerable content from a male perspective targeting women aged 18-35.</p>
+
+            <div class="highlight-box">
+                <p>"The things he wrote at 2am and deleted before you woke up."</p>
+            </div>
+
+            <p>The ultimate goal is to build an engaged following that will eventually convert to listeners of Akshay's original music. This strategy uses AI-generated surreal B-roll visuals combined with emotionally resonant text to create a distinctive aesthetic that stands out from generic content.</p>
+        </section>
+
+        <!-- BRAND POSITIONING -->
+        <section class="section">
+            <h2>1. Brand Positioning</h2>
+
+            <h3>Brand Identity</h3>
+            <table>
+                <tr>
+                    <th>Element</th>
+                    <th>Definition</th>
+                </tr>
+                <tr>
+                    <td>Brand Name</td>
+                    <td>Confessions of a Romantic</td>
+                </tr>
+                <tr>
+                    <td>Voice</td>
+                    <td>Male vulnerability, poetic honesty, quiet intensity</td>
+                </tr>
+                <tr>
+                    <td>Visual Aesthetic</td>
+                    <td>Surreal, dreamlike, slightly unsettling beauty</td>
+                </tr>
+                <tr>
+                    <td>Emotional Territory</td>
+                    <td>Unspoken love, 2am thoughts, almost-confessions</td>
+                </tr>
+            </table>
+
+            <h3>Target Audience</h3>
+            <table>
+                <tr>
+                    <th>Attribute</th>
+                    <th>Description</th>
+                </tr>
+                <tr>
+                    <td>Demographics</td>
+                    <td>Women, 18-35 years old</td>
+                </tr>
+                <tr>
+                    <td>Psychographics</td>
+                    <td>Hopeless romantics, emotionally intelligent, values depth over surface</td>
+                </tr>
+                <tr>
+                    <td>Content Behavior</td>
+                    <td>Saves quotes, shares emotional content, engages with poetry/lyrics</td>
+                </tr>
+                <tr>
+                    <td>Pain Point</td>
+                    <td>Craves emotional depth from men; rarely sees male vulnerability</td>
+                </tr>
+            </table>
+
+            <h3>Why This Works</h3>
+            <ul class="checklist">
+                <li>Male vulnerability content is rare and highly shareable</li>
+                <li>"Send this to him" virality potential</li>
+                <li>Natural bridge to Akshay's songwriting (authentic, not forced)</li>
+                <li>Clear niche = algorithm-friendly categorization</li>
+                <li>Emotional content has highest save/share rates</li>
+            </ul>
+        </section>
+
+        <!-- VISUAL DIRECTION -->
+        <section class="section">
+            <h2>2. Visual Direction</h2>
+
+            <h3>The Aesthetic: "Lucid Romanticism"</h3>
+            <p>Not generic stock footage. The visuals should feel like a waking dream - beautiful but slightly uncanny, emotional but not cheesy.</p>
+
+            <table>
+                <tr>
+                    <th>Visual Element</th>
+                    <th>Direction</th>
+                </tr>
+                <tr>
+                    <td>Motion</td>
+                    <td>Slow, hypnotic, drifting camera movements</td>
+                </tr>
+                <tr>
+                    <td>Color Palette</td>
+                    <td>Muted blues, warm amber streetlights, deep shadows</td>
+                </tr>
+                <tr>
+                    <td>Subjects</td>
+                    <td>Solitary figures, empty spaces, symbolic objects</td>
+                </tr>
+                <tr>
+                    <td>Atmosphere</td>
+                    <td>Melancholic, intimate, 2am energy</td>
+                </tr>
+                <tr>
+                    <td>Surreal Elements</td>
+                    <td>Objects fading, dissolving, floating; time manipulation</td>
+                </tr>
+            </table>
+
+            <h3>Visual Concepts by Theme</h3>
+            <table>
+                <tr>
+                    <th>Confession Theme</th>
+                    <th>Visual Concept</th>
+                </tr>
+                <tr>
+                    <td>Unspoken love</td>
+                    <td>A man's silhouette dissolving into city lights</td>
+                </tr>
+                <tr>
+                    <td>2am thoughts</td>
+                    <td>Empty street, neon sign flickering, door bricked shut</td>
+                </tr>
+                <tr>
+                    <td>Words deleted</td>
+                    <td>Text messages floating away like paper in wind</td>
+                </tr>
+                <tr>
+                    <td>Heartbreak</td>
+                    <td>A rose blooming in reverse, petals returning to bud</td>
+                </tr>
+                <tr>
+                    <td>Longing</td>
+                    <td>Two shadows walking parallel, never touching</td>
+                </tr>
+                <tr>
+                    <td>The almost</td>
+                    <td>Door slowly closing, golden light leaking through gap</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- THE CONFESSIONS -->
+        <section class="section">
+            <h2>3. Content: The 10 Confessions</h2>
+            <p>Each confession is designed for 10-15 second Reels with text overlay and voiceover. Below are the texts, visual directions, and exact AI prompts for production.</p>
+
+            <div class="confession-card">
+                <div class="confession-number">Confession #1 - The Unspoken</div>
+                <div class="confession-text">
+                    "I told her I was fine with being friends.<br>
+                    I wasn't.<br>
+                    I just didn't want to lose her twice."
+                </div>
+                <div class="visual-direction">
+                    <strong>Visual Direction</strong>
+                    <p>Two coffee cups on table, one slowly fading to transparent</p>
+                </div>
+                <div class="prompt-box">
+                    <strong>Runway Gen-3 Prompt:</strong>
+                    "Cinematic, two coffee cups on wooden table in dim cafe, one cup slowly becoming transparent and fading away, warm amber lighting, melancholic mood, slow motion, 4K"
+                </div>
+            </div>
+
+            <div class="confession-card">
+                <div class="confession-number">Confession #2 - The 2AM Delete</div>
+                <div class="confession-text">
+                    "I wrote 'I miss you' seventeen times tonight.<br>
+                    Sent 'haha yeah I've been busy too.'"
+                </div>
+                <div class="visual-direction">
+                    <strong>Visual Direction</strong>
+                    <p>Phone screen glowing in dark room, text bubbles dissolving into smoke</p>
+                </div>
+                <div class="prompt-box">
+                    <strong>Runway Gen-3 Prompt:</strong>
+                    "Cinematic, phone screen glowing in completely dark room, text message bubbles floating up and dissolving into smoke, blue light on face, intimate atmosphere, slow drift, 4K"
+                </div>
+            </div>
+
+            <div class="confession-card">
+                <div class="confession-number">Confession #3 - The Almost</div>
+                <div class="confession-text">
+                    "She asked why I never told her how I felt.<br>
+                    I said I didn't know.<br>
+                    I knew.<br>
+                    I was terrified she'd say yes."
+                </div>
+                <div class="visual-direction">
+                    <strong>Visual Direction</strong>
+                    <p>Door slowly closing, warm light narrowing to a sliver</p>
+                </div>
+                <div class="prompt-box">
+                    <strong>Runway Gen-3 Prompt:</strong>
+                    "Cinematic, wooden door slowly closing in warm hallway, golden light narrowing to a thin sliver then darkness, nostalgic feeling, smooth motion, 4K"
+                </div>
+            </div>
+
+            <div class="confession-card">
+                <div class="confession-number">Confession #4 - The Quiet Love</div>
+                <div class="confession-text">
+                    "I don't write love songs for the ones who stayed.<br>
+                    Only for the ones who never knew they were the song."
+                </div>
+                <div class="visual-direction">
+                    <strong>Visual Direction</strong>
+                    <p>Empty concert hall, single spotlight slowly dimming</p>
+                </div>
+                <div class="prompt-box">
+                    <strong>Runway Gen-3 Prompt:</strong>
+                    "Cinematic, empty concert hall with rows of velvet seats, single spotlight slowly dimming to darkness, lonely atmosphere, wide shot, slow fade, 4K"
+                </div>
+            </div>
+
+            <div class="confession-card">
+                <div class="confession-number">Confession #5 - The Truth He Won't Say</div>
+                <div class="confession-text">
+                    "She thinks I moved on.<br>
+                    I just got better at pretending<br>
+                    the songs aren't about her."
+                </div>
+                <div class="visual-direction">
+                    <strong>Visual Direction</strong>
+                    <p>Man walking through crowded street, everyone else in slow motion</p>
+                </div>
+                <div class="prompt-box">
+                    <strong>Runway Gen-3 Prompt:</strong>
+                    "Cinematic, man walking through crowded city street, everyone around him moving in slow motion blur while he's sharp, isolated feeling, shallow depth of field, 4K"
+                </div>
+            </div>
+
+            <div class="confession-card">
+                <div class="confession-number">Confession #6 - The Notes App Confession</div>
+                <div class="confession-text">
+                    "Things I'll never send:<br>
+                    'I still check if you watched my stories first.'"
+                </div>
+                <div class="visual-direction">
+                    <strong>Visual Direction</strong>
+                    <p>Notes app aesthetic, text typing and deleting repeatedly</p>
+                </div>
+                <div class="prompt-box">
+                    <strong>Runway Gen-3 Prompt:</strong>
+                    "Cinematic, close-up of phone notes app, text typing 'I miss you' then deleting letter by letter repeatedly, dark room, blue glow, intimate, 4K"
+                </div>
+            </div>
+
+            <div class="confession-card">
+                <div class="confession-number">Confession #7 - The Real Reason</div>
+                <div class="confession-text">
+                    "She asked why I write sad songs.<br>
+                    I said it's just art.<br>
+                    The truth?<br>
+                    Happy doesn't need to be remembered."
+                </div>
+                <div class="visual-direction">
+                    <strong>Visual Direction</strong>
+                    <p>Rain on window, city lights blurred behind</p>
+                </div>
+                <div class="prompt-box">
+                    <strong>Runway Gen-3 Prompt:</strong>
+                    "Cinematic, rain drops on window glass at night, city lights blurred and bokeh behind, melancholic mood, slow motion water trails, 4K"
+                </div>
+            </div>
+
+            <div class="confession-card">
+                <div class="confession-number">Confession #8 - The Definition</div>
+                <div class="confession-text">
+                    "Romantic: someone who feels everything<br>
+                    and says almost nothing."
+                </div>
+                <div class="visual-direction">
+                    <strong>Visual Direction</strong>
+                    <p>Man standing still as world moves in time-lapse around him</p>
+                </div>
+                <div class="prompt-box">
+                    <strong>Runway Gen-3 Prompt:</strong>
+                    "Cinematic, silhouette of man standing still in city square, timelapse of people rushing past him as blurs, lonely atmosphere, golden hour fading to night, 4K"
+                </div>
+            </div>
+
+            <div class="confession-card">
+                <div class="confession-number">Confession #9 - The Admission</div>
+                <div class="confession-text">
+                    "I don't fear rejection.<br>
+                    I fear the moment she realizes<br>
+                    I was always more invested than I let on."
+                </div>
+                <div class="visual-direction">
+                    <strong>Visual Direction</strong>
+                    <p>Two shadows on wall, one slowly fading</p>
+                </div>
+                <div class="prompt-box">
+                    <strong>Runway Gen-3 Prompt:</strong>
+                    "Cinematic, two human shadows cast on concrete wall, one shadow slowly fading and disappearing, surreal, emotional, soft lighting, 4K"
+                </div>
+            </div>
+
+            <div class="confession-card">
+                <div class="confession-number">Confession #10 - The Paradox</div>
+                <div class="confession-text">
+                    "I write words for a living.<br>
+                    But when she's in front of me,<br>
+                    I forget every single one."
+                </div>
+                <div class="visual-direction">
+                    <strong>Visual Direction</strong>
+                    <p>Pages of notebook flying away in wind, empty hands remaining</p>
+                </div>
+                <div class="prompt-box">
+                    <strong>Runway Gen-3 Prompt:</strong>
+                    "Cinematic, pages of handwritten notebook flying away in wind, hands reaching but unable to catch them, dreamy atmosphere, slow motion, outdoor golden light, 4K"
+                </div>
+            </div>
+        </section>
+
+        <!-- TOOLS & PRODUCTION -->
+        <section class="section">
+            <h2>4. Tools & Production Workflow</h2>
+
+            <h3>Required Tools</h3>
+            <div class="tools-grid">
+                <div class="tool-card">
+                    <h4>Runway Gen-3 Alpha</h4>
+                    <div class="price">~$15/month</div>
+                    <p>AI video generation. Best for surreal, cinematic B-rolls. Use the prompts provided above.</p>
+                </div>
+                <div class="tool-card">
+                    <h4>CapCut</h4>
+                    <div class="price">Free</div>
+                    <p>Video editing. Add text overlays, voiceover, music, and export in 9:16 format.</p>
+                </div>
+                <div class="tool-card">
+                    <h4>Phone/Mic</h4>
+                    <div class="price">Existing</div>
+                    <p>Record voiceover narration. Quiet room, speak slowly and intimately.</p>
+                </div>
+                <div class="tool-card">
+                    <h4>Linktree / Stan Store</h4>
+                    <div class="price">Free tier</div>
+                    <p>Link in bio hub connecting to Spotify, Apple Music, and featured content.</p>
+                </div>
+            </div>
+
+            <h3>Production Workflow Per Reel</h3>
+
+            <div class="workflow-step">
+                <div class="step-number">1</div>
+                <div class="step-content">
+                    <h4>Generate B-Roll in Runway</h4>
+                    <p>Copy the prompt from this document. Generate 2-3 variations. Select the best one (5-10 second clip).</p>
+                </div>
+            </div>
+
+            <div class="workflow-step">
+                <div class="step-number">2</div>
+                <div class="step-content">
+                    <h4>Import to CapCut</h4>
+                    <p>Create new project (9:16 aspect ratio). Import the AI-generated clip.</p>
+                </div>
+            </div>
+
+            <div class="workflow-step">
+                <div class="step-number">3</div>
+                <div class="step-content">
+                    <h4>Add Text Overlay</h4>
+                    <p>Use clean sans-serif font (Montserrat, Helvetica). Center or lower-third placement. Animate text to fade in word-by-word or line-by-line.</p>
+                </div>
+            </div>
+
+            <div class="workflow-step">
+                <div class="step-number">4</div>
+                <div class="step-content">
+                    <h4>Add Audio Layer</h4>
+                    <p><strong>Option A (Recommended):</strong> Record Akshay's voice narrating the confession - intimate, slow, slightly raw.<br>
+                    <strong>Option B:</strong> Use trending emotional audio at low volume underneath.</p>
+                </div>
+            </div>
+
+            <div class="workflow-step">
+                <div class="step-number">5</div>
+                <div class="step-content">
+                    <h4>Export & Post</h4>
+                    <p>Export 1080p, 9:16. Caption: minimal ("..." or single emoji). Hashtags: #confessionsofaromantic #poetryreels #whatmenwonttell (3-5 max).</p>
+                </div>
+            </div>
+
+            <h3>Time Estimate</h3>
+            <table>
+                <tr>
+                    <th>Task</th>
+                    <th>Time (First Time)</th>
+                    <th>Time (After Practice)</th>
+                </tr>
+                <tr>
+                    <td>Generate B-roll in Runway</td>
+                    <td>10-15 min</td>
+                    <td>5 min</td>
+                </tr>
+                <tr>
+                    <td>Edit in CapCut</td>
+                    <td>15-20 min</td>
+                    <td>8-10 min</td>
+                </tr>
+                <tr>
+                    <td>Record voiceover</td>
+                    <td>5-10 min</td>
+                    <td>3-5 min</td>
+                </tr>
+                <tr>
+                    <td><strong>Total per Reel</strong></td>
+                    <td><strong>30-45 min</strong></td>
+                    <td><strong>15-20 min</strong></td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- PROFILE OPTIMIZATION -->
+        <section class="section">
+            <h2>5. Profile Optimization</h2>
+
+            <h3>Display Name</h3>
+            <div class="bio-option">
+                Akshay HL | Confessions of a Romantic
+            </div>
+            <p>Searchable for both personal name and brand concept.</p>
+
+            <h3>Bio Options (Choose One)</h3>
+
+            <div class="bio-option">
+                <strong>Option A - Mysterious (Recommended)</strong>
+                The things he wrote at 2am and deleted.<br>
+                Lyricist. Songwriter.<br>
+                &darr; The songs behind the silence
+            </div>
+
+            <div class="bio-option">
+                <strong>Option B - Direct</strong>
+                What men feel but won't tell you.<br>
+                Words by @akshayhlofficial<br>
+                &darr; Listen to the full confessions
+            </div>
+
+            <div class="bio-option">
+                <strong>Option C - Poetic</strong>
+                Romantics don't move on.<br>
+                They just write better songs.<br>
+                &darr; Hear what I couldn't say
+            </div>
+
+            <h3>Link in Bio Structure</h3>
+            <table>
+                <tr>
+                    <th>Link</th>
+                    <th>Destination</th>
+                </tr>
+                <tr>
+                    <td>"Listen to My Music"</td>
+                    <td>Spotify / Apple Music profile</td>
+                </tr>
+                <tr>
+                    <td>"Latest Confession"</td>
+                    <td>Most recent or best-performing Reel</td>
+                </tr>
+                <tr>
+                    <td>"The Song That Started It"</td>
+                    <td>Akshay's most emotional/representative track</td>
+                </tr>
+            </table>
+
+            <h3>Profile Picture</h3>
+            <ul class="checklist">
+                <li>Use Akshay's face (not a logo) - builds parasocial connection</li>
+                <li>Moody lighting - match the surreal aesthetic</li>
+                <li>Partial profile or looking away - mysterious, not posed</li>
+                <li>Color grade to match content (muted, warm shadows)</li>
+            </ul>
+
+            <h3>Story Highlights</h3>
+            <table>
+                <tr>
+                    <th>Highlight Name</th>
+                    <th>Content</th>
+                </tr>
+                <tr>
+                    <td>"Confessions"</td>
+                    <td>Best performing reels reshared to stories</td>
+                </tr>
+                <tr>
+                    <td>"The Songs"</td>
+                    <td>Behind the music, studio clips, song teasers</td>
+                </tr>
+                <tr>
+                    <td>"2AM"</td>
+                    <td>Darkest/most vulnerable content</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- FUNNEL STRATEGY -->
+        <section class="section">
+            <h2>6. Funnel: Confessions to Songs</h2>
+            <p>The content strategy must ultimately drive listeners to Akshay's music. Here's the conversion architecture:</p>
+
+            <div class="funnel-diagram">
+                <div class="funnel-layer primary">
+                    <strong>80% - Pure Confessions</strong><br>
+                    <small>Build audience. No music mention. Goal: follows, saves, shares.</small>
+                </div>
+                <div class="funnel-arrow">&darr;</div>
+                <div class="funnel-layer secondary">
+                    <strong>15% - Confession + Song Tease</strong><br>
+                    <small>"I wrote this confession 3 years ago. Then turned it into a song. Link in bio."</small>
+                </div>
+                <div class="funnel-arrow">&darr;</div>
+                <div class="funnel-layer tertiary">
+                    <strong>5% - Origin Stories</strong><br>
+                    <small>Full storytelling about specific songs. Direct link to listen.</small>
+                </div>
+            </div>
+
+            <h3>Bridge Content Templates</h3>
+
+            <div class="confession-card">
+                <div class="confession-number">Template: Confession to Song Bridge</div>
+                <div class="confession-text">
+                    "I wrote this confession three years ago.<br>
+                    Then I turned it into a song.<br>
+                    Link in bio if you want to hear what it became."
+                </div>
+                <div class="visual-direction">
+                    <strong>Execution</strong>
+                    <p>Play 5 seconds of the actual song at the end of the Reel. Creates curiosity gap.</p>
+                </div>
+            </div>
+
+            <div class="confession-card">
+                <div class="confession-number">Template: Origin Story</div>
+                <div class="confession-text">
+                    "The story behind [Song Name]:<br>
+                    She left on a Tuesday.<br>
+                    I wrote this by Friday.<br>
+                    It took me two years to finish it."
+                </div>
+                <div class="visual-direction">
+                    <strong>Execution</strong>
+                    <p>Full storytelling format. Ends with song playing. Direct CTA to streaming link.</p>
+                </div>
+            </div>
+
+            <h3>Conversion Triggers</h3>
+            <table>
+                <tr>
+                    <th>Trigger</th>
+                    <th>Action</th>
+                </tr>
+                <tr>
+                    <td>Every 10th post</td>
+                    <td>End with "This one became a song. Link in bio."</td>
+                </tr>
+                <tr>
+                    <td>Post hits 10K+ views</td>
+                    <td>Pin comment: "The song version is in my bio"</td>
+                </tr>
+                <tr>
+                    <td>DMs asking about writing</td>
+                    <td>"I actually turned some of these into songs - want the link?"</td>
+                </tr>
+                <tr>
+                    <td>Story engagement</td>
+                    <td>Poll: "Should I show you the song behind this confession?"</td>
+                </tr>
+            </table>
+
+            <h3>Pinned Post (Critical)</h3>
+            <p>Pin a Reel that bridges both worlds. Script:</p>
+            <div class="highlight-box">
+                <p>"People ask why I post these confessions.<br>
+                Because these aren't just words.<br>
+                They're the songs I was too scared to sing out loud.<br>
+                Until now.<br>
+                [Cut to performance or song playing]"</p>
+            </div>
+        </section>
+
+        <!-- POSTING SCHEDULE -->
+        <section class="section">
+            <h2>7. Launch Schedule</h2>
+
+            <h3>30-Day Launch Plan</h3>
+            <table>
+                <tr>
+                    <th>Phase</th>
+                    <th>Duration</th>
+                    <th>Focus</th>
+                    <th>Posting Frequency</th>
+                </tr>
+                <tr>
+                    <td>Foundation</td>
+                    <td>Days 1-14</td>
+                    <td>Test hooks, establish aesthetic, build initial audience</td>
+                    <td>1 Reel/day</td>
+                </tr>
+                <tr>
+                    <td>Optimization</td>
+                    <td>Days 15-21</td>
+                    <td>Double down on top performers, introduce variations</td>
+                    <td>1 Reel/day</td>
+                </tr>
+                <tr>
+                    <td>Expansion</td>
+                    <td>Days 22-30</td>
+                    <td>Start bridge content, begin music integration</td>
+                    <td>1 Reel/day + Stories</td>
+                </tr>
+            </table>
+
+            <h3>Engagement Requirements</h3>
+            <ul class="checklist">
+                <li>Spend 15-30 minutes daily engaging with similar accounts</li>
+                <li>Reply to every comment within first hour of posting</li>
+                <li>Follow and engage with accounts in the poetry/quotes niche</li>
+                <li>Use 3-5 targeted hashtags per post (not 30 generic ones)</li>
+            </ul>
+        </section>
+
+        <!-- SUCCESS METRICS -->
+        <section class="section">
+            <h2>8. Success Metrics</h2>
+
+            <table>
+                <tr>
+                    <th>Metric</th>
+                    <th>30-Day Target</th>
+                    <th>90-Day Target</th>
+                </tr>
+                <tr>
+                    <td>Followers</td>
+                    <td>500-1,000</td>
+                    <td>5,000-10,000</td>
+                </tr>
+                <tr>
+                    <td>Avg. Reel Views</td>
+                    <td>1,000-5,000</td>
+                    <td>10,000-50,000</td>
+                </tr>
+                <tr>
+                    <td>Save Rate</td>
+                    <td>3-5%</td>
+                    <td>5-8%</td>
+                </tr>
+                <tr>
+                    <td>Share Rate</td>
+                    <td>1-2%</td>
+                    <td>2-4%</td>
+                </tr>
+                <tr>
+                    <td>Link Clicks (to music)</td>
+                    <td>Track baseline</td>
+                    <td>50-100/week</td>
+                </tr>
+            </table>
+
+            <h3>Key Performance Indicators</h3>
+            <ul class="checklist">
+                <li><strong>Saves</strong> - Most important. Indicates emotional resonance.</li>
+                <li><strong>Shares</strong> - Viral potential. "Send this to him" behavior.</li>
+                <li><strong>Comments</strong> - Depth of connection. Look for personal stories.</li>
+                <li><strong>Profile Visits</strong> - Intent to follow or learn more.</li>
+                <li><strong>Link Clicks</strong> - Ultimate conversion to music listener.</li>
+            </ul>
+        </section>
+
+        <!-- NEXT STEPS -->
+        <section class="cta-section">
+            <h3>Next Steps for Production Team</h3>
+            <p>
+                1. Set up Runway Gen-3 account ($15/month)<br>
+                2. Produce first 3 Reels using confessions #1, #2, #3<br>
+                3. Optimize profile per Section 5<br>
+                4. Begin posting and engagement rhythm<br>
+                5. Review performance after 7 days, adjust if needed
+            </p>
+        </section>
+
+        <footer>
+            <p>Confessions of a Romantic | Content Strategy Brief</p>
+            <p>Prepared for @akshayhlofficial | March 2026</p>
+        </footer>
+    </div>
+</body>
+</html>

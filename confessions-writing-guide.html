@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confessions Writing Guide | Prompt Formula</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f0f23 100%);
+            color: #e8e8e8;
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 60px 40px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+            padding-bottom: 40px;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 300;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+            background: linear-gradient(90deg, #f8b500, #e8d5b7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            color: #888;
+            letter-spacing: 2px;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            font-weight: 400;
+            margin: 50px 0 25px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f8b500;
+            display: inline-block;
+        }
+
+        h3 {
+            font-size: 1.2rem;
+            font-weight: 500;
+            margin: 30px 0 15px;
+            color: #f8b500;
+        }
+
+        p {
+            margin-bottom: 15px;
+            color: #ccc;
+        }
+
+        .highlight-box {
+            background: rgba(248, 181, 0, 0.1);
+            border-left: 3px solid #f8b500;
+            padding: 25px 30px;
+            margin: 25px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .highlight-box p {
+            margin: 0;
+            font-size: 1.05rem;
+            color: #e8d5b7;
+        }
+
+        .section {
+            margin-bottom: 50px;
+        }
+
+        .prompt-box {
+            background: #0d0d1a;
+            padding: 25px;
+            border-radius: 8px;
+            margin: 20px 0;
+            font-family: 'Monaco', 'Consolas', monospace;
+            font-size: 0.9rem;
+            color: #7fdbca;
+            border: 1px solid rgba(127, 219, 202, 0.2);
+            white-space: pre-wrap;
+            line-height: 1.8;
+        }
+
+        .prompt-box .label {
+            color: #f8b500;
+            font-family: 'Segoe UI', sans-serif;
+            font-weight: 600;
+            display: block;
+            margin-bottom: 15px;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: rgba(255,255,255,0.03);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        th, td {
+            padding: 15px 20px;
+            text-align: left;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+
+        th {
+            background: rgba(248, 181, 0, 0.15);
+            color: #f8b500;
+            font-weight: 500;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+        }
+
+        td {
+            color: #bbb;
+        }
+
+        .good {
+            color: #7fdbca;
+        }
+
+        .bad {
+            color: #ff6b6b;
+        }
+
+        .example-card {
+            background: rgba(255,255,255,0.03);
+            border-radius: 12px;
+            padding: 25px;
+            margin: 20px 0;
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .example-card.good-example {
+            border-left: 3px solid #7fdbca;
+        }
+
+        .example-card.bad-example {
+            border-left: 3px solid #ff6b6b;
+        }
+
+        .example-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .example-label.good {
+            color: #7fdbca;
+        }
+
+        .example-label.bad {
+            color: #ff6b6b;
+        }
+
+        .example-text {
+            font-size: 1.15rem;
+            font-style: italic;
+            color: #fff;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+
+        .example-why {
+            font-size: 0.9rem;
+            color: #888;
+            padding-top: 15px;
+            border-top: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .formula-box {
+            background: rgba(248, 181, 0, 0.08);
+            border: 1px solid rgba(248, 181, 0, 0.2);
+            border-radius: 12px;
+            padding: 30px;
+            margin: 25px 0;
+        }
+
+        .formula-box h4 {
+            color: #f8b500;
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+
+        .formula-step {
+            display: flex;
+            gap: 15px;
+            margin: 15px 0;
+            align-items: flex-start;
+        }
+
+        .formula-number {
+            width: 30px;
+            height: 30px;
+            background: #f8b500;
+            color: #1a1a2e;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            font-size: 0.85rem;
+            flex-shrink: 0;
+        }
+
+        .formula-content {
+            color: #ccc;
+        }
+
+        .theme-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .theme-card {
+            background: rgba(255,255,255,0.03);
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .theme-card h4 {
+            color: #f8b500;
+            font-size: 0.9rem;
+            margin-bottom: 10px;
+        }
+
+        .theme-card p {
+            font-size: 0.9rem;
+            margin: 0;
+            color: #999;
+        }
+
+        ul {
+            list-style: none;
+            margin: 15px 0;
+        }
+
+        ul li {
+            padding: 8px 0;
+            padding-left: 25px;
+            position: relative;
+            color: #bbb;
+        }
+
+        ul li:before {
+            content: "→";
+            position: absolute;
+            left: 0;
+            color: #f8b500;
+        }
+
+        .do-dont {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin: 25px 0;
+        }
+
+        .do-column, .dont-column {
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        .do-column {
+            background: rgba(127, 219, 202, 0.1);
+            border: 1px solid rgba(127, 219, 202, 0.2);
+        }
+
+        .dont-column {
+            background: rgba(255, 107, 107, 0.1);
+            border: 1px solid rgba(255, 107, 107, 0.2);
+        }
+
+        .do-column h4 {
+            color: #7fdbca;
+            margin-bottom: 15px;
+        }
+
+        .dont-column h4 {
+            color: #ff6b6b;
+            margin-bottom: 15px;
+        }
+
+        .do-column ul li:before {
+            content: "✓";
+            color: #7fdbca;
+        }
+
+        .dont-column ul li:before {
+            content: "✗";
+            color: #ff6b6b;
+        }
+
+        .copy-prompt {
+            background: #f8b500;
+            color: #1a1a2e;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 6px;
+            font-weight: 600;
+            cursor: pointer;
+            margin-top: 15px;
+            font-size: 0.9rem;
+        }
+
+        .copy-prompt:hover {
+            background: #e8a800;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 60px;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: #555;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 40px 25px;
+            }
+
+            .do-dont {
+                grid-template-columns: 1fr;
+            }
+
+            h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Confessions Writing Guide</h1>
+            <p class="subtitle">The Exact Formula to Generate Content That Hits</p>
+        </header>
+
+        <!-- THE CORE INSIGHT -->
+        <section class="section">
+            <h2>The Core Insight</h2>
+
+            <div class="highlight-box">
+                <p><strong>The Target Reader:</strong> Women who are drawn to emotionally unavailable men. They want to hear what THOSE men feel but never say. The confession should make her think: "I wish he would say this to me."</p>
+            </div>
+
+            <p>The man in these confessions is NOT:</p>
+            <ul>
+                <li>Toxic or manipulative</li>
+                <li>Emotionally incompetent</li>
+                <li>A jerk who "doesn't know how to communicate"</li>
+                <li>Playing games or being avoidant on purpose</li>
+            </ul>
+
+            <p>The man in these confessions IS:</p>
+            <ul>
+                <li>Overwhelmed by how much he feels</li>
+                <li>Afraid because he cares TOO much, not too little</li>
+                <li>Silent because the feeling is too big for words</li>
+                <li>Deeply emotionally intelligent but struggling to express it</li>
+                <li>Someone women should fall in love with</li>
+            </ul>
+        </section>
+
+        <!-- THE FORMULA -->
+        <section class="section">
+            <h2>The Writing Formula</h2>
+
+            <div class="formula-box">
+                <h4>Structure of a Confession That Works</h4>
+
+                <div class="formula-step">
+                    <div class="formula-number">1</div>
+                    <div class="formula-content">
+                        <strong>Surface Observation</strong><br>
+                        Start with something visible or something he appears to do/feel.
+                    </div>
+                </div>
+
+                <div class="formula-step">
+                    <div class="formula-number">2</div>
+                    <div class="formula-content">
+                        <strong>The Twist / Real Truth</strong><br>
+                        Reveal that the surface isn't the truth. The real reason is deeper.
+                    </div>
+                </div>
+
+                <div class="formula-step">
+                    <div class="formula-number">3</div>
+                    <div class="formula-content">
+                        <strong>The Vulnerable Core</strong><br>
+                        End with the raw, universal fear or feeling that makes it relatable.
+                    </div>
+                </div>
+            </div>
+
+            <h3>Example Breakdown</h3>
+
+            <div class="example-card good-example">
+                <div class="example-text">
+                    "The moment I knew I wanted her forever<br>
+                    was the same moment I started planning<br>
+                    how to survive when she leaves."
+                </div>
+                <div class="example-why">
+                    <strong>Surface:</strong> "I knew I wanted her forever" (romantic, positive)<br>
+                    <strong>Twist:</strong> "was the same moment" (unexpected turn)<br>
+                    <strong>Vulnerable Core:</strong> "planning how to survive when she leaves" (universal fear of loss that EVERYONE has)
+                </div>
+            </div>
+        </section>
+
+        <!-- THEMES THAT WORK -->
+        <section class="section">
+            <h2>Themes That Work</h2>
+
+            <div class="theme-grid">
+                <div class="theme-card">
+                    <h4>Fear of Loss</h4>
+                    <p>The terror that comes with finally having something worth losing.</p>
+                </div>
+                <div class="theme-card">
+                    <h4>Feeling Too Much</h4>
+                    <p>Being overwhelmed by the depth of emotion, not knowing how to contain it.</p>
+                </div>
+                <div class="theme-card">
+                    <h4>First Time Feeling This</h4>
+                    <p>Never experiencing this depth before, being unprepared for it.</p>
+                </div>
+                <div class="theme-card">
+                    <h4>The Size of the Feeling</h4>
+                    <p>What he feels is too big for words, so he stays silent.</p>
+                </div>
+                <div class="theme-card">
+                    <h4>Being Seen</h4>
+                    <p>Fear of showing all of himself at once, being truly known.</p>
+                </div>
+                <div class="theme-card">
+                    <h4>Not Being Enough</h4>
+                    <p>Worry that he'll disappoint her, become a regret.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- DO AND DON'T -->
+        <section class="section">
+            <h2>Do's and Don'ts</h2>
+
+            <div class="do-dont">
+                <div class="do-column">
+                    <h4>DO</h4>
+                    <ul>
+                        <li>Make him overwhelmed by love</li>
+                        <li>Show fear that comes from caring too much</li>
+                        <li>Use universal fears everyone has</li>
+                        <li>Make women want to comfort him</li>
+                        <li>Be specific and visceral</li>
+                        <li>Show emotional intelligence</li>
+                        <li>Make silence feel full, not empty</li>
+                    </ul>
+                </div>
+                <div class="dont-column">
+                    <h4>DON'T</h4>
+                    <ul>
+                        <li>Make him look like an idiot</li>
+                        <li>Sound toxic or manipulative</li>
+                        <li>Use generic "I miss you" language</li>
+                        <li>Make avoidance seem like a choice</li>
+                        <li>Be confusing or overly poetic</li>
+                        <li>Use violent/weapon metaphors</li>
+                        <li>Sound like a greeting card</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXAMPLES: GOOD VS BAD -->
+        <section class="section">
+            <h2>Examples: What Works vs What Doesn't</h2>
+
+            <div class="example-card bad-example">
+                <div class="example-label bad">DOESN'T WORK</div>
+                <div class="example-text">
+                    "I wrote 'I miss you' seventeen times tonight.<br>
+                    Sent 'haha yeah I've been busy too.'"
+                </div>
+                <div class="example-why">
+                    <strong>Why it fails:</strong> Too generic. "I miss you" is surface-level. The contrast feels manufactured, not emotionally true. You've seen this format a hundred times.
+                </div>
+            </div>
+
+            <div class="example-card good-example">
+                <div class="example-label good">WORKS</div>
+                <div class="example-text">
+                    "I didn't go quiet because I stopped feeling.<br>
+                    I went quiet because I felt something<br>
+                    I'd never felt before.<br>
+                    And I didn't have the words yet."
+                </div>
+                <div class="example-why">
+                    <strong>Why it works:</strong> His silence is because the feeling is NEW and BIG, not because he's avoidant. It's his first time feeling this. Women understand this and empathize instead of judge.
+                </div>
+            </div>
+
+            <div class="example-card bad-example">
+                <div class="example-label bad">DOESN'T WORK</div>
+                <div class="example-text">
+                    "The more I like her,<br>
+                    the less I text back.<br>
+                    Not because I don't care.<br>
+                    Because I care enough to not need her to know that yet."
+                </div>
+                <div class="example-why">
+                    <strong>Why it fails:</strong> Sounds like toxic game-playing. Makes him look manipulative and calculated. Red flag behavior dressed up as depth.
+                </div>
+            </div>
+
+            <div class="example-card good-example">
+                <div class="example-label good">WORKS</div>
+                <div class="example-text">
+                    "I'm not afraid of loving her.<br>
+                    I'm afraid of loving her so loudly<br>
+                    that she finally sees how much power she has."
+                </div>
+                <div class="example-why">
+                    <strong>Why it works:</strong> His fear is about being VULNERABLE, not about playing games. He loves loudly—he's just afraid of what happens when she realizes how much. That's beautiful, not toxic.
+                </div>
+            </div>
+
+            <div class="example-card bad-example">
+                <div class="example-label bad">DOESN'T WORK</div>
+                <div class="example-text">
+                    "I don't write love songs for the ones who stayed.<br>
+                    Only for the ones who never knew they were the song."
+                </div>
+                <div class="example-why">
+                    <strong>Why it fails:</strong> Confusing. Takes too long to understand. The meaning isn't immediately clear, so the emotional hit doesn't land.
+                </div>
+            </div>
+
+            <div class="example-card good-example">
+                <div class="example-label good">WORKS</div>
+                <div class="example-text">
+                    "I've loved before.<br>
+                    But she's the first one<br>
+                    who made me understand<br>
+                    why people write songs about it."
+                </div>
+                <div class="example-why">
+                    <strong>Why it works:</strong> Simple. Clear. Universal. "This is different. She's different." Every woman wants to be the one who made him finally understand.
+                </div>
+            </div>
+        </section>
+
+        <!-- THE MASTER PROMPT -->
+        <section class="section">
+            <h2>The Master Prompt for AI Generation</h2>
+            <p>Copy and paste this into ChatGPT, Claude, or any AI tool to generate more confessions:</p>
+
+            <div class="prompt-box">
+                <span class="label">Copy This Prompt:</span>
+You are writing short, emotionally powerful confessions from the perspective of a deeply romantic but emotionally guarded man. These will be used for Instagram Reels.
+
+THE AUDIENCE:
+Women aged 18-35 who are drawn to emotionally unavailable men. They want to hear what those men feel but never say. The confession should make her think: "I wish he would say this to me."
+
+THE CHARACTER:
+- He feels TOO MUCH, not too little
+- His silence comes from the SIZE of the feeling, not avoidance
+- He's experiencing depth he's never felt before
+- He's emotionally intelligent, just struggling to express it
+- Women should fall in love with him, not see him as a red flag
+
+THE RULES:
+1. NEVER make him look toxic, manipulative, or like an idiot
+2. NEVER use generic phrases like "I miss you"
+3. NEVER be confusing or overly poetic—clarity is key
+4. NEVER use violence/weapon metaphors
+5. ALWAYS tap into universal fears: loss, not being enough, feeling too much
+6. ALWAYS make his silence feel FULL, not empty
+7. ALWAYS end with something deeply relatable
+
+THE STRUCTURE:
+- Line 1-2: Surface observation (what it looks like)
+- Line 3-4: The twist (what's really happening)
+- Line 5-6: The vulnerable core (universal truth)
+
+THEMES TO USE:
+- Fear of losing something now that he finally has it
+- Feeling something for the first time and not having words
+- Being overwhelmed by how much he cares
+- The terror of being truly seen
+- Fear of not being enough for her
+
+LENGTH: 3-6 lines. Short enough to read in 10 seconds. Every word must earn its place.
+
+NOW: Write 10 confessions following these rules. Each should hit emotionally and make women want to share it.
+            </div>
+        </section>
+
+        <!-- VARIATION PROMPTS -->
+        <section class="section">
+            <h2>Variation Prompts</h2>
+            <p>Use these to generate specific types of confessions:</p>
+
+            <h3>For "Fear of Loss" Confessions:</h3>
+            <div class="prompt-box">
+                <span class="label">Prompt:</span>
+Write 5 confessions about the fear that comes with finally having something worth losing. The man has found real love and is terrified of it ending. He's not being negative—he's being honest about how scary it is to care this much. Make women feel the weight of how much he values her.
+            </div>
+
+            <h3>For "First Time Feeling This" Confessions:</h3>
+            <div class="prompt-box">
+                <span class="label">Prompt:</span>
+Write 5 confessions about experiencing a depth of feeling for the first time. He's loved before, but this is different. He doesn't have a roadmap. He's overwhelmed but in the most beautiful way. Make women feel special—like they're the reason he finally understands.
+            </div>
+
+            <h3>For "Why He's Silent" Confessions:</h3>
+            <div class="prompt-box">
+                <span class="label">Prompt:</span>
+Write 5 confessions explaining why he goes quiet. NOT because he doesn't care—because he cares so much the feeling is too big for words. His silence is full, not empty. Make women understand what's happening behind his quiet moments.
+            </div>
+
+            <h3>For "Being Seen" Confessions:</h3>
+            <div class="prompt-box">
+                <span class="label">Prompt:</span>
+Write 5 confessions about the fear of being truly seen. He wants to show her everything, but he's afraid of what happens when someone sees all of you at once. Not because he's hiding something bad—because he's never trusted anyone with this much of himself before.
+            </div>
+        </section>
+
+        <!-- APPROVED CONFESSIONS -->
+        <section class="section">
+            <h2>Approved Confessions (Ready to Use)</h2>
+            <p>These have been reviewed and approved. Use these as the gold standard:</p>
+
+            <div class="example-card good-example">
+                <div class="example-label good">APPROVED #1</div>
+                <div class="example-text">
+                    "I write words for a living.<br>
+                    But when she's in front of me,<br>
+                    I forget every single one."
+                </div>
+            </div>
+
+            <div class="example-card good-example">
+                <div class="example-label good">APPROVED #2</div>
+                <div class="example-text">
+                    "I don't fear rejection.<br>
+                    I fear the moment she realizes<br>
+                    I was always more invested than I let on."
+                </div>
+            </div>
+
+            <div class="example-card good-example">
+                <div class="example-label good">APPROVED #3</div>
+                <div class="example-text">
+                    "Romantic: someone who feels everything<br>
+                    and says almost nothing."
+                </div>
+            </div>
+
+            <div class="example-card good-example">
+                <div class="example-label good">APPROVED #4</div>
+                <div class="example-text">
+                    "The moment I knew I wanted her forever<br>
+                    was the same moment I started planning<br>
+                    how to survive when she leaves."
+                </div>
+            </div>
+
+            <div class="example-card good-example">
+                <div class="example-label good">APPROVED #5</div>
+                <div class="example-text">
+                    "I've never been afraid of her leaving.<br>
+                    I'm afraid of the version of myself<br>
+                    that would beg her to stay."
+                </div>
+            </div>
+
+            <div class="example-card good-example">
+                <div class="example-label good">APPROVED #6</div>
+                <div class="example-text">
+                    "I didn't go quiet because I stopped feeling.<br>
+                    I went quiet because I felt something<br>
+                    I'd never felt before.<br>
+                    And I didn't have the words yet."
+                </div>
+            </div>
+
+            <div class="example-card good-example">
+                <div class="example-label good">APPROVED #7</div>
+                <div class="example-text">
+                    "She doesn't know<br>
+                    that every time she walks into a room,<br>
+                    I have to remind myself to breathe normally."
+                </div>
+            </div>
+
+            <div class="example-card good-example">
+                <div class="example-label good">APPROVED #8</div>
+                <div class="example-text">
+                    "I'm not afraid of loving her.<br>
+                    I'm afraid of loving her so loudly<br>
+                    that she finally sees how much power she has."
+                </div>
+            </div>
+
+            <div class="example-card good-example">
+                <div class="example-label good">APPROVED #9</div>
+                <div class="example-text">
+                    "No one told me<br>
+                    that finding the right person<br>
+                    doesn't make you confident.<br>
+                    It makes you terrified<br>
+                    of everything you suddenly have to lose."
+                </div>
+            </div>
+
+            <div class="example-card good-example">
+                <div class="example-label good">APPROVED #10</div>
+                <div class="example-text">
+                    "I don't stay up thinking about the past.<br>
+                    I stay up thinking about the future—<br>
+                    hoping I don't become someone<br>
+                    she looks back on and wonders<br>
+                    why she stayed so long."
+                </div>
+            </div>
+        </section>
+
+        <!-- QUALITY CHECK -->
+        <section class="section">
+            <h2>Quality Check Before Posting</h2>
+            <p>Run every confession through this checklist:</p>
+
+            <table>
+                <tr>
+                    <th>Question</th>
+                    <th>Required Answer</th>
+                </tr>
+                <tr>
+                    <td>Would a woman want to send this to someone?</td>
+                    <td class="good">Yes</td>
+                </tr>
+                <tr>
+                    <td>Does it make him look like someone to fall in love with?</td>
+                    <td class="good">Yes</td>
+                </tr>
+                <tr>
+                    <td>Is the emotion universal (not just his specific situation)?</td>
+                    <td class="good">Yes</td>
+                </tr>
+                <tr>
+                    <td>Is it immediately clear on first read?</td>
+                    <td class="good">Yes</td>
+                </tr>
+                <tr>
+                    <td>Does it feel like you've read this exact thing before?</td>
+                    <td class="bad">No</td>
+                </tr>
+                <tr>
+                    <td>Does he sound toxic, avoidant, or like a red flag?</td>
+                    <td class="bad">No</td>
+                </tr>
+                <tr>
+                    <td>Is it longer than 6 lines?</td>
+                    <td class="bad">No</td>
+                </tr>
+            </table>
+        </section>
+
+        <footer>
+            <p>Confessions of a Romantic | Writing Guide</p>
+            <p>For @akshayhlofficial</p>
+        </footer>
+    </div>
+</body>
+</html>
